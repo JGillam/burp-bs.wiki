@@ -97,8 +97,11 @@ __printError(String message)__
 Example: if there is a value that must be incremented on every request, the storage map can hold on to that value from one request to the next. Storage is accessed by using either the standard Java Map API methods or by using the BeanShell shortcuts as follows:
 
 To set a key "x" to the value "foo" in the storage map:
+
     storage{"x"} = "foo";
+
 To retrieve the value for the key "x" and assign it to y:
+
     y = storage{"x"};
 
 ## Caveats
